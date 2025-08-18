@@ -1,0 +1,37 @@
+{
+  "workflow_context": {
+    "current_stage_id": null,
+    "current_step_id": null,
+    "current_behavior_id": null,
+    "execution_history": []
+  },
+  "agent_memory": {
+    "thinking_history": [],
+    "analysis_results": [],
+    "data_insights": [],
+    "learned_patterns": [],
+    "user_intent_observations": [],
+    "situation_tracking": [],
+    "long_term_memory": [],
+    "user_preferences": []
+  },
+  "variables": {},
+  "frontend_state": {
+    "notebook": {
+      "chapters": [],
+      "variables": {},
+      "memory": {},
+      "context": {}
+    },
+    "workflow_state": {},
+    "agent": {}
+  },
+  "execution_stats": {
+    "total_executions": 0,
+    "last_execution_time": null,
+    "average_execution_time": 0
+  },
+  "brain_cell_id": "workflow_demo",
+  "created_at": "2025-08-15T13:01:43.460075",
+  "last_updated": "2025-08-15T13:01:43.460080"
+}
